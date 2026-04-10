@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Biography</title>
+
+    
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Betania+Patmos&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="main-container">
+
+    <!-- Header -->
+    <div class="container">
+        <h1 class="title">
+            <span class="ared">A</span> short 
+            <span class="bblue">biography</span> of 
+            <span class="mgreen">Me</span>
+        </h1>
+        <img class="image" src="./images/fatim_b_gai.jpg" alt="My Photo">
+    </div>
+
+    <!-- Navigation Links -->
+    <div class="nav">
+        <button data-id="bio">Biography</button>
+       <button data-id="info"> Fatim's </button>
+       <button data-id="qualities">Qualities</button>
+    </div>
+
+    <!-- Content Sections -->
+    <div class="my-bio">
+
+            <div id="bio" class="section active">
+                <span class="close-btn" onclick="closeSection()"><i class="ri-close-line"></i></span>
+            <h2 class="biography">Who is Fatoumatta </h2>
+            <p class="bio-cont">
+                Fatoumatta B. Gai or Fatim Batch. Gai is a dedicated university student in The Gambia with a growing passion for technology and innovation. With a strong academic focus and a keen interest in fields such as cloud computing, cybersecurity, and software development, she is actively building the skills needed to thrive in the global tech industry.
+            </p>
+        </div>
+
+        <div id="info" class="section">
+            <span class="close-btn" onclick="closeSection()"><i class="ri-close-line"></i></span>
+            <h2 class="additional-info">Additional Information </h2>
+            <p class="bio-cont">
+                Alongside her studies, Fatim demonstrates curiosity, discipline, and a commitment to continuous learning. She is particularly interested in pursuing a career in cloud computing, where she aims to design, manage, and secure modern digital systems. Through self-driven learning, practical projects, and academic training, she is steadily working toward becoming a highly skilled IT professional.
+            </p>
+        </div>
+
+        <div id="qualities" class="section">
+            <span class="close-btn" onclick="closeSection()"><i class="ri-close-line"></i></span>
+            <h2 class="personal-qualities">Personal Qualities </h2>
+            <p class="bio-cont">
+                Ambitious and forward-thinking, B. Gai aspires to contribute to the growth of technology both locally and internationally, positioning herself for opportunities beyond borders while remaining rooted in her community.
+            </p>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
